@@ -50,7 +50,7 @@
     <div class="mark">🛡️</div>
     <h1>سياسة خصوصية جاك كود</h1>
     <p>خصوصيتك أولاً — رسائلك تبقى على جهازك ولا تذهب إلا حيث تحدّد أنت.</p>
-    <div class="date">آخر تحديث: 2026/11/01</div>
+    <div class="date">آخر تحديث: 2026/12/03</div>
   </div>
 
   <div class="wrap">
@@ -65,6 +65,7 @@
         <li><b>الإعدادات وعناوين البريد المستلمة</b> التي تُدخلها أنت.</li>
         <li><b>بيانات حساب Gmail للإرسال</b> (البريد وكلمة مرور التطبيقات App Password) — تُخزَّن مشفّرة في التخزين الآمن للنظام (Android Keystore).</li>
         <li><b>بيانات الترخيص:</b> عند تشغيل التطبيق يُرسَل معرّف مُجزّأ للجهاز (SHA-256 لمعرّف Android، لا يمكن عكسه) مع عدد العمليات المجانية المستخدمة وإصدار التطبيق إلى خادم الترخيص الخاص بنا، لحفظ رصيدك المجاني واشتراكك ومنع إعادة ضبط الرصيد بإعادة التثبيت. وعند الاشتراك تُضاف الباقة ومرجع الدفع.</li>
+        <li><b>بيانات الحساب:</b> رقم جوالك، وبصمة مشفّرة لمعرّف جهازك (لا المعرّف نفسه)، وبصمة مشفّرة لكلمة المرور (لا تصلنا كلمة المرور أبداً)، وتواريخ الربط ونقل الحساب — انظر البند 5.</li>
       </ul>
 
       <h2>3. كيف تُستخدم البيانات</h2>
@@ -73,29 +74,34 @@
       <h2>4. النقل والتخزين والأمان</h2>
       <p class="sec">تُخزَّن الرسائل والإعدادات محلياً على جهازك. يتم إرسال البريد مباشرةً من جهازك إلى خوادم Gmail (SMTP) عبر اتصال مشفّر (TLS). لا يمرّ محتوى رسائلك بأي خادم تابع لنا. إن اخترت في الإعدادات وضع «خادم خاص» فتُرسَل الرسائل المطابقة إلى عنوان الخادم الذي تُدخله أنت فقط.</p>
 
-      <h2>5. الأذونات</h2>
+      <h2>5. حسابك ورقم الجوال</h2>
+      <p class="sec">لإنشاء الحساب نحفظ على خادمنا: رقم جوالك، وبصمة مشفّرة لمعرّف جهازك (لا المعرّف نفسه)، وبصمة مشفّرة لكلمة المرور تُحسب على جهازك (لا تصلنا كلمة المرور أبداً)، وتواريخ الربط ونقل الحساب. الغرض الوحيد: ربط الحساب بجهاز واحد وحمايته. يُتحقّق من الرقم برسالة يرسلها جوالك إلى رقمه نفسه، ولا نقرأ غيرها. طلبات التحقق غير المكتملة تُحذف تلقائياً بعد يومين، والجلسات الخاملة بعد 180 يوماً.</p>
+
+      <h2>6. الأذونات</h2>
       <ul>
-        <li><b>استقبال/قراءة SMS:</b> الوظيفة الأساسية — التقاط الرسائل المطابقة لقواعدك وتحويلها.</li>
+        <li><b>استقبال/قراءة SMS:</b> الوظيفة الأساسية — التقاط الرسائل المطابقة لقواعدك وتحويلها، والتحقق من رقم جوالك عند إنشاء الحساب.</li>
         <li><b>جهات الاتصال:</b> مطابقة القواعد المبنية على أسماء جهات الاتصال (محلياً).</li>
-        <li><b>الإشعارات وخدمة الخلفية والتشغيل عند الإقلاع:</b> لمواصلة الالتقاط والتحويل في الخلفية وإعلامك بالنتيجة.</li>
+        <li><b>الإشعارات والتشغيل عند الإقلاع واستثناء تحسين البطارية:</b> لمواصلة الالتقاط والتحويل في الخلفية وإعلامك بالنتيجة.</li>
         <li><b>البصمة:</b> لقفل التطبيق اختيارياً — تتم المصادقة بواسطة النظام ولا نصل إلى بصمتك.</li>
-        <li><b>الإنترنت:</b> لإرسال البريد والتحقق من الاشتراك.</li>
+        <li><b>الإنترنت:</b> لإرسال البريد والتحقق من الحساب والاشتراك.</li>
       </ul>
 
-      <h2>6. أطراف ثالثة</h2>
+      <h2>7. أطراف ثالثة</h2>
       <ul>
         <li><b>Google (Gmail SMTP):</b> لتسليم البريد إلى العناوين التي تحددها.</li>
+        <li><b>Cloudflare:</b> يستضيف خادم الحساب والترخيص الخاص بنا (لا يمرّ به محتوى رسائلك).</li>
         <li><b>Moyasar</b> (بوابة دفع مرخّصة في السعودية): عند الدفع تُرسل بيانات البطاقة مباشرةً إلى Moyasar لمعالجتها، ولا يخزّن التطبيق ولا خوادمنا بيانات بطاقتك.</li>
       </ul>
       <p class="sec">تخضع هذه الخدمات لسياسات خصوصية مزوّديها.</p>
 
-      <h2>7. تحكّمك ببياناتك وحذفها</h2>
-      <p class="sec">يمكنك في أي وقت حذف الرسائل أو القواعد أو المستلمين من داخل التطبيق، وأخذ نسخة احتياطية أو استعادتها. حذف التطبيق يزيل كل البيانات المحلية نهائياً. لطلب حذف بيانات الاشتراك المرتبطة بجهازك من خادم الترخيص راسلنا على البريد أدناه.</p>
+      <h2>8. تحكّمك ببياناتك وحذف الحساب</h2>
+      <p class="sec">يمكنك في أي وقت حذف الرسائل أو القواعد أو المستلمين من داخل التطبيق، وأخذ نسخة احتياطية أو استعادتها. حذف التطبيق يزيل كل البيانات المحلية نهائياً.</p>
+      <p class="sec"><b>حذف الحساب:</b> من التطبيق «البروفايل ← حذف الحساب»، أو دون الحاجة للتطبيق من الصفحة: <a href="https://jakcode-auth.jakcode-auth.workers.dev/account/delete">jakcode-auth.jakcode-auth.workers.dev/account/delete</a>. يُحذف الحساب وكل بياناته من خادمنا فوراً ونهائياً. ولأي طلب آخر راسلنا على البريد أدناه.</p>
 
-      <h2>8. خصوصية الأطفال</h2>
+      <h2>9. خصوصية الأطفال</h2>
       <p class="sec">التطبيق موجّه للبالغين (18 عاماً فأكثر)، وغير موجّه للأطفال، ولا يجمع بيانات منهم عمداً.</p>
 
-      <h2>9. التغييرات على السياسة</h2>
+      <h2>10. التغييرات على السياسة</h2>
       <p class="sec">قد نحدّث هذه السياسة من وقت لآخر، وسيظهر تاريخ آخر تحديث بالأعلى.</p>
     </div>
 
@@ -110,7 +116,7 @@
     <!-- English version -->
     <div class="card en">
       <h1 style="font-size:24px;font-weight:900;margin-bottom:14px">CODE (Jak Code) — Privacy Policy</h1>
-      <p class="sec" style="margin-bottom:6px">Last updated: 2026-11-01</p>
+      <p class="sec" style="margin-bottom:6px">Last updated: 2026-12-03</p>
       <h2>1. Introduction</h2>
       <p class="sec">This policy explains how <b>CODE (Jak Code)</b>, published on Google Play by Digital Pro Studios (Mohammed Alsodi), handles your data. The app captures SMS messages that match rules you define and forwards them to your email.</p>
       <h2>2. Data the app handles</h2>
@@ -120,29 +126,34 @@
         <li><b>Settings and recipient email addresses</b> you enter.</li>
         <li><b>Gmail sending credentials</b> (address and App Password), stored encrypted in Android Keystore.</li>
         <li><b>Licensing data:</b> when the app runs, a hashed device identifier (SHA-256 of the Android ID, non-reversible), the number of free operations used and the app version are sent to our licensing server to keep your free quota and subscription and prevent quota resets by reinstalling. On purchase, the plan and payment reference are added.</li>
+        <li><b>Account data:</b> your mobile number, a hashed fingerprint of your device ID (not the ID itself), a hash of your password (we never receive the password), and link/transfer dates — see section 5.</li>
       </ul>
       <h2>3. How data is used</h2>
       <p class="sec">Captured messages are used for one purpose only: sending them to the email addresses you chose. We never sell your data or use it for advertising or analytics. The app contains no ads or trackers.</p>
       <h2>4. Transfer, storage &amp; security</h2>
       <p class="sec">Messages and settings are stored locally on your device. Email is sent directly from your device to Gmail SMTP over an encrypted (TLS) connection. Your message content never passes through any server of ours. If you choose "custom server" mode in settings, matching messages are sent only to the server address you enter.</p>
-      <h2>5. Permissions</h2>
+      <h2>5. Your account &amp; phone number</h2>
+      <p class="sec">For your account our server stores: your mobile number, a hashed fingerprint of your device ID (not the ID itself), a hash of your password computed on your device (we never receive the password), and link/transfer dates. The sole purpose is tying the account to one device and protecting it. The number is verified by an SMS your phone sends to itself; we read nothing else. Unfinished verification requests are deleted automatically after two days, and idle sessions after 180 days.</p>
+      <h2>6. Permissions</h2>
       <ul>
-        <li><b>Receive/read SMS:</b> the core function — capturing and forwarding messages that match your rules.</li>
+        <li><b>Receive/read SMS:</b> the core function — capturing and forwarding messages that match your rules, and verifying your number when you create an account.</li>
         <li><b>Contacts:</b> matching contact-name rules, locally.</li>
-        <li><b>Notifications, background service, start at boot:</b> to keep capturing and forwarding in the background and notify you of results.</li>
+        <li><b>Notifications, start at boot, battery-optimization exemption:</b> to keep capturing and forwarding in the background and notify you of results.</li>
         <li><b>Biometrics:</b> optional app lock — authentication is handled by the system; we never access your fingerprint.</li>
-        <li><b>Internet:</b> to send email and verify subscriptions.</li>
+        <li><b>Internet:</b> to send email and verify your account and subscription.</li>
       </ul>
-      <h2>6. Third parties</h2>
+      <h2>7. Third parties</h2>
       <ul>
         <li><b>Google (Gmail SMTP):</b> to deliver email to the addresses you set.</li>
+        <li><b>Cloudflare:</b> hosts our account and licensing server (your message content never passes through it).</li>
         <li><b>Moyasar</b> (licensed Saudi payment gateway): card details go directly to Moyasar for processing; neither the app nor our servers store your card data.</li>
       </ul>
-      <h2>7. Your control &amp; deletion</h2>
-      <p class="sec">You can delete messages, rules or recipients in the app at any time, and back up or restore. Uninstalling removes all local data permanently. To request deletion of subscription data linked to your device on our licensing server, email us below.</p>
-      <h2>8. Children's privacy</h2>
+      <h2>8. Your control &amp; account deletion</h2>
+      <p class="sec">You can delete messages, rules or recipients in the app at any time, and back up or restore. Uninstalling removes all local data permanently.</p>
+      <p class="sec"><b>Delete your account:</b> in the app via "Profile → Delete account", or without the app at <a href="https://jakcode-auth.jakcode-auth.workers.dev/account/delete">jakcode-auth.jakcode-auth.workers.dev/account/delete</a>. The account and all its data are removed from our server immediately and permanently. For any other request, email us below.</p>
+      <h2>9. Children's privacy</h2>
       <p class="sec">The app is intended for adults (18+), is not directed to children, and does not knowingly collect their data.</p>
-      <h2>9. Changes</h2>
+      <h2>10. Changes</h2>
       <p class="sec">We may update this policy from time to time; the last-updated date appears above.</p>
       <p class="sec" style="margin-top:14px"><b>Contact:</b> Mohammed Alsodi — <a href="mailto:alsodimohammed@gmail.com">alsodimohammed@gmail.com</a></p>
     </div>
